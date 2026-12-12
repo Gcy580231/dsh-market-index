@@ -1,13 +1,13 @@
-# refresh index run — 2026-12-11T10:22:16Z
+# refresh index run — 2026-12-12T10:35:24Z
 
 ## npm install
 ```
 
-added 6 packages in 969ms
+added 6 packages in 817ms
 ```
 ## generate
 ```
-[2026-12-11T10:22:14.020Z] loading dsh.so verification index …
+[2026-12-12T10:35:22.085Z] loading dsh.so verification index …
 file:///home/runner/work/dsh-market-index/dsh-market-index/generate.mjs:45
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
                          ^
