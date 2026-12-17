@@ -1,4 +1,4 @@
-# refresh index run — 2026-12-17T01:27:17Z
+# refresh index run — 2026-12-17T23:40:51Z
 
 ## npm install
 ```
@@ -7,7 +7,7 @@ added 6 packages in 2s
 ```
 ## generate
 ```
-[2026-12-17T01:27:14.351Z] loading dsh.so verification index …
+[2026-12-17T23:40:49.287Z] loading dsh.so verification index …
 file:///home/runner/work/dsh-market-index/dsh-market-index/generate.mjs:45
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
                          ^
@@ -19,5 +19,5 @@ Error: HTTP 404
     at async main (file:///home/runner/work/dsh-market-index/dsh-market-index/generate.mjs:237:20)
     at async file:///home/runner/work/dsh-market-index/dsh-market-index/generate.mjs:365:1
 
-Node.js v22.23.5
+Node.js v22.24.0
 ```
